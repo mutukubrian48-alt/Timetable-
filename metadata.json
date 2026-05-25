@@ -1,0 +1,6 @@
+{
+  "name": "Class Timetable Reminder",
+  "description": "Weekly class schedule planner that triggers real-time alerts and simulation tests for upcoming classes starting within 1 hour.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
